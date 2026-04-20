@@ -1,11 +1,10 @@
 {
   "version": 2,
-  "dgSpecHash": "H2/k2Drd0MM=",
+  "dgSpecHash": "59pFcewEm+g=",
   "success": true,
-  "projectFilePath": "C:\\Users\\Pekus\\source\\repos\\Agenda-api\\Agenda-api\\Agenda-api.csproj",
+  "projectFilePath": "C:\\Users\\Pekus\\Desktop\\agenda\\Agenda\\Agenda-api\\Agenda-api\\Agenda-api.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\Pekus\\.nuget\\packages\\humanizer.core\\2.14.1\\humanizer.core.2.14.1.nupkg.sha512",
-    "C:\\Users\\Pekus\\.nuget\\packages\\microsoft.aspnetcore.identity.entityframeworkcore\\10.0.5\\microsoft.aspnetcore.identity.entityframeworkcore.10.0.5.nupkg.sha512",
     "C:\\Users\\Pekus\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.5\\microsoft.aspnetcore.openapi.10.0.5.nupkg.sha512",
     "C:\\Users\\Pekus\\.nuget\\packages\\microsoft.build.framework\\18.0.2\\microsoft.build.framework.18.0.2.nupkg.sha512",
     "C:\\Users\\Pekus\\.nuget\\packages\\microsoft.codeanalysis.analyzers\\3.11.0\\microsoft.codeanalysis.analyzers.3.11.0.nupkg.sha512",
@@ -41,9 +40,9 @@
       "code": "NU1510",
       "level": "Warning",
       "message": "PackageReference Microsoft.Extensions.Configuration.Json não será podado. Considere remover este pacote das dependências, pois\u00A0ele provavelmente é desnecessário.",
-      "projectPath": "C:\\Users\\Pekus\\source\\repos\\Agenda-api\\Agenda-api\\Agenda-api.csproj",
+      "projectPath": "C:\\Users\\Pekus\\Desktop\\agenda\\Agenda\\Agenda-api\\Agenda-api\\Agenda-api.csproj",
       "warningLevel": 1,
-      "filePath": "C:\\Users\\Pekus\\source\\repos\\Agenda-api\\Agenda-api\\Agenda-api.csproj",
+      "filePath": "C:\\Users\\Pekus\\Desktop\\agenda\\Agenda\\Agenda-api\\Agenda-api\\Agenda-api.csproj",
       "libraryId": "Microsoft.Extensions.Configuration.Json",
       "targetGraphs": [
         "net10.0"

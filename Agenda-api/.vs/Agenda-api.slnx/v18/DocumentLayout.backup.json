@@ -1,7 +1,36 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\Pekus\\source\\repos\\Agenda-api\\",
-  "Documents": [],
+  "WorkspaceRootPath": "C:\\Users\\Pekus\\Desktop\\agenda\\Agenda\\Agenda-api\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7A676DA0-DF7F-004E-35A2-838450B7F5AC}|Agenda-api\\Agenda-api.csproj|c:\\users\\pekus\\desktop\\agenda\\agenda\\agenda-api\\agenda-api\\data\\postgrescontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A676DA0-DF7F-004E-35A2-838450B7F5AC}|Agenda-api\\Agenda-api.csproj|solutionrelative:agenda-api\\data\\postgrescontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A676DA0-DF7F-004E-35A2-838450B7F5AC}|Agenda-api\\Agenda-api.csproj|c:\\users\\pekus\\desktop\\agenda\\agenda\\agenda-api\\agenda-api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A676DA0-DF7F-004E-35A2-838450B7F5AC}|Agenda-api\\Agenda-api.csproj|solutionrelative:agenda-api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A676DA0-DF7F-004E-35A2-838450B7F5AC}|Agenda-api\\Agenda-api.csproj|c:\\users\\pekus\\desktop\\agenda\\agenda\\agenda-api\\agenda-api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{7A676DA0-DF7F-004E-35A2-838450B7F5AC}|Agenda-api\\Agenda-api.csproj|solutionrelative:agenda-api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A676DA0-DF7F-004E-35A2-838450B7F5AC}|Agenda-api\\Agenda-api.csproj|c:\\users\\pekus\\desktop\\agenda\\agenda\\agenda-api\\agenda-api\\models\\agendamento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A676DA0-DF7F-004E-35A2-838450B7F5AC}|Agenda-api\\Agenda-api.csproj|solutionrelative:agenda-api\\models\\agendamento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A676DA0-DF7F-004E-35A2-838450B7F5AC}|Agenda-api\\Agenda-api.csproj|c:\\users\\pekus\\desktop\\agenda\\agenda\\agenda-api\\agenda-api\\models\\servico.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A676DA0-DF7F-004E-35A2-838450B7F5AC}|Agenda-api\\Agenda-api.csproj|solutionrelative:agenda-api\\models\\servico.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A676DA0-DF7F-004E-35A2-838450B7F5AC}|Agenda-api\\Agenda-api.csproj|c:\\users\\pekus\\desktop\\agenda\\agenda\\agenda-api\\agenda-api\\models\\barbeiro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A676DA0-DF7F-004E-35A2-838450B7F5AC}|Agenda-api\\Agenda-api.csproj|solutionrelative:agenda-api\\models\\barbeiro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A676DA0-DF7F-004E-35A2-838450B7F5AC}|Agenda-api\\Agenda-api.csproj|c:\\users\\pekus\\desktop\\agenda\\agenda\\agenda-api\\agenda-api\\models\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A676DA0-DF7F-004E-35A2-838450B7F5AC}|Agenda-api\\Agenda-api.csproj|solutionrelative:agenda-api\\models\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
@@ -9,7 +38,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": -1,
+          "SelectedChildIndex": 10,
           "Children": [
             {
               "$type": "Bookmark",
@@ -50,6 +79,92 @@
             {
               "$type": "Bookmark",
               "Name": "ST:1:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PostgresContext.cs",
+              "DocumentMoniker": "C:\\Users\\Pekus\\Desktop\\agenda\\Agenda\\Agenda-api\\Agenda-api\\Data\\PostgresContext.cs",
+              "RelativeDocumentMoniker": "Agenda-api\\Data\\PostgresContext.cs",
+              "ToolTip": "C:\\Users\\Pekus\\Desktop\\agenda\\Agenda\\Agenda-api\\Agenda-api\\Data\\PostgresContext.cs",
+              "RelativeToolTip": "Agenda-api\\Data\\PostgresContext.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAA9wCUAAAB4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T17:14:23.912Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Pekus\\Desktop\\agenda\\Agenda\\Agenda-api\\Agenda-api\\Program.cs",
+              "RelativeDocumentMoniker": "Agenda-api\\Program.cs",
+              "ToolTip": "C:\\Users\\Pekus\\Desktop\\agenda\\Agenda\\Agenda-api\\Agenda-api\\Program.cs",
+              "RelativeToolTip": "Agenda-api\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T17:14:17.472Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Pekus\\Desktop\\agenda\\Agenda\\Agenda-api\\Agenda-api\\appsettings.json",
+              "RelativeDocumentMoniker": "Agenda-api\\appsettings.json",
+              "ToolTip": "C:\\Users\\Pekus\\Desktop\\agenda\\Agenda\\Agenda-api\\Agenda-api\\appsettings.json",
+              "RelativeToolTip": "Agenda-api\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-17T17:14:12.765Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Agendamento.cs",
+              "DocumentMoniker": "C:\\Users\\Pekus\\Desktop\\agenda\\Agenda\\Agenda-api\\Agenda-api\\Models\\Agendamento.cs",
+              "RelativeDocumentMoniker": "Agenda-api\\Models\\Agendamento.cs",
+              "ToolTip": "C:\\Users\\Pekus\\Desktop\\agenda\\Agenda\\Agenda-api\\Agenda-api\\Models\\Agendamento.cs",
+              "RelativeToolTip": "Agenda-api\\Models\\Agendamento.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T18:48:30.53Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Servico.cs",
+              "DocumentMoniker": "C:\\Users\\Pekus\\Desktop\\agenda\\Agenda\\Agenda-api\\Agenda-api\\Models\\Servico.cs",
+              "RelativeDocumentMoniker": "Agenda-api\\Models\\Servico.cs",
+              "ToolTip": "C:\\Users\\Pekus\\Desktop\\agenda\\Agenda\\Agenda-api\\Agenda-api\\Models\\Servico.cs",
+              "RelativeToolTip": "Agenda-api\\Models\\Servico.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T18:46:48.703Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Barbeiro.cs",
+              "DocumentMoniker": "C:\\Users\\Pekus\\Desktop\\agenda\\Agenda\\Agenda-api\\Agenda-api\\Models\\Barbeiro.cs",
+              "RelativeDocumentMoniker": "Agenda-api\\Models\\Barbeiro.cs",
+              "ToolTip": "C:\\Users\\Pekus\\Desktop\\agenda\\Agenda\\Agenda-api\\Agenda-api\\Models\\Barbeiro.cs",
+              "RelativeToolTip": "Agenda-api\\Models\\Barbeiro.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T18:45:26.774Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Cliente.cs",
+              "DocumentMoniker": "C:\\Users\\Pekus\\Desktop\\agenda\\Agenda\\Agenda-api\\Agenda-api\\Models\\Cliente.cs",
+              "RelativeDocumentMoniker": "Agenda-api\\Models\\Cliente.cs",
+              "ToolTip": "C:\\Users\\Pekus\\Desktop\\agenda\\Agenda\\Agenda-api\\Agenda-api\\Models\\Cliente.cs",
+              "RelativeToolTip": "Agenda-api\\Models\\Cliente.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T18:43:44.291Z"
             }
           ]
         }
